@@ -1,0 +1,545 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(144, 147, 147);
+    font-family:Blinker;
+}
+.overflow_menu{
+    width: 100vw;
+    height: 45px;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    padding-left: 10px;
+    background-color: black;
+    transform: translateY(-100%);
+    overflow: hidden;
+}
+.overflow_line{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+}
+.overflow_menu img{
+    height: 50px;
+    width: 50px;
+    margin-right: 180px;  
+}
+.overflow_menu nav{
+    height: 100%;
+    width: 100vw;
+display: grid;
+grid-template-columns: 1fr;
+gap: 20px;
+background-color: rgb(23, 22, 22);
+transform: translateX(-10px) translateY(-8px);
+
+}
+.container h2{
+    font-size: 2rem;
+}
+/* subcontainer one styles */
+/* nav{
+    display: flex;
+    padding: 10px 20px;
+} */
+li{
+    display: inline-block;
+    margin-left: 30px;
+    
+}
+a{
+ text-decoration: none;
+ color: rgb(250, 247, 247);
+}
+.content_subcontainerone{
+    text-align: center;
+    margin-top: 300px;
+}
+h5{
+    width: 100%;
+    height: 50px;
+    margin: 20px 20PX;
+    /* background-color: blue; */
+}
+h5 i{
+    margin: 5px;
+    padding: 5px 15px;
+    font-size: large;
+    border: 1px solid rgb(139, 142, 139);
+    border-radius: 50%;
+    color: rgb(182, 180, 178);
+}
+
+.menucard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    justify-self: start;
+    position: relative;
+    transform: translateY(-50px);
+}
+.menucard_img{
+    /* border: solid; */
+    height: 60px;
+    width: 50px;
+    background-image: url(./img/ferrari_2_u.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.one{
+    width: 100%;
+    height: 100vh;
+    background-image:linear-gradient(rgba(0, 0, 0,0.5),transparent 90%, rgba(0, 0, 0,0.5)), url(./img/html1.webp);
+    background-size: 100% 100%;
+    /* background-size: contain; */
+    background-repeat: no-repeat;
+    color: white;
+}
+@media (max-width:575.98px) {
+  .one{
+    height: 100vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(0, 0, 0,0.5),transparent 90%, rgba(0, 0, 0,0.5)), url(./img/html1\ copy.webp);
+
+  }
+  .menucard{
+    opacity:0 ;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(50px);
+  }
+ 
+  .overflow_menu{
+    transform: translateY(0);
+  }
+  .overflow_menu:hover{
+    height: 45vh;
+  }
+
+}
+
+/* subcontainer two styles */
+.two{
+    width: 300vw;
+    height: 100vh;
+    display: flex; 
+     overflow-x: hidden;
+     gap: 10px;
+       
+}
+.content_box{
+    height: 10vh;
+    color: rgb(252, 252, 252);
+    text-align: center;
+    padding-top: 400px;
+}
+.content_subcontainertwo{
+    height: 100vh;
+   width: 100%;
+    
+}
+ .card1{
+    background-image: url(./img/img2.jpeg);
+    background-size: cover;
+    width: 100vw;
+   animation-name: card1;
+   animation-duration: 5s; 
+   animation-iteration-count: infinite;
+   /* animation-timing-function: ease-in-out; */
+ animation-timing-function: cubic-bezier(1.50, 0.5, 0.2, 0.1);
+   
+    
+}
+@keyframes card1{
+    0%{
+        transform: translateX(100%);
+    }
+    50%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-300vw);
+    }
+}
+
+
+.card2{
+    background-image: url(./img/img3.webp);
+    background-size: cover;
+ width: 100vw;  
+ animation-name: card2; 
+ animation-delay: 0.2s;
+ animation-duration: 5s;  
+ animation-iteration-count: infinite;
+  /* animation-timing-function: ease-out; */
+  animation-timing-function: cubic-bezier(3, 0.5, 0.2, 0.5);
+
+}
+@keyframes card2{
+    0%{
+        transform: translateX(100%);
+    }
+    50%{
+        transform: translateX(0vw);
+        
+    }
+    100%{
+        transform: translateX(-100vw);
+    }
+}
+ 
+
+
+.card3{
+    background-image: url(./img/img4.webp);
+    background-size: cover;
+ width: 100vw; 
+ animation-name: card3; 
+ animation-delay: 1.9s;
+ animation-duration: 5s; 
+ animation-iteration-count: infinite; 
+  /* animation-timing-function: ease-out;    */
+   animation-timing-function: cubic-bezier(1.50, 0.5, 0.2, 0.1);
+}
+@keyframes card3{
+    0%{
+        transform: translateX(100%);
+    }
+    50%{
+        transform: translateX(0vw);
+    }
+    100%{
+        transform: translateX(-200vw);
+    }
+}
+
+@media (max-width:575.98px){
+ .content_subcontainertwo{
+    height: 80vh;
+   width: 100vw;
+    color: rgb(8, 8, 7);  
+}
+.card1{
+    height: 80vh;
+    width: 100vw;
+    background-image: url(./img/img2.jpeg);
+    background-size: 100% 100%;
+}
+.card1{
+    height: 80vh;
+    width: 100vw;
+    background-image: url(./img/img3.webp);
+    background-size: 100% 100%;
+}
+.card1{
+    height: 80vh;
+    width: 100vw;
+    background-image: url(./img/img4.webp);
+    background-size: 100% 100%;
+}
+}
+
+
+/* subcontainer three styless */
+
+.three{
+    height: 100vh;
+    width: 100%;
+    padding: 30px;
+    background-color: white;
+    padding-top: 100px;
+
+}
+img{
+    width: 80%;
+    height: 50vh; 
+    
+}
+ .three .thirdcard{
+    width: 50%;
+    height: 50vh;
+    float: right;
+    padding: 10px;
+     margin-bottom: 50px;
+}
+.line{
+    text-align: center;
+    display: flex;
+    justify-self: last baseline;
+    margin: 0 auto;
+    
+}
+.line pre{
+    width: 50px;
+    border-bottom: 1px solid black;
+}
+.thirdcard .content{
+    width: 50%;
+}
+.line li{
+    list-style: circle;
+}
+.thirdcontent_card{
+    width: 60%;
+    font-size: x-large;
+    margin-left: 120px;
+}
+.thirdcontent_card h6{
+    margin-top: 10px;
+}
+
+@media (max-width:575.98px){
+    .three{
+        display: grid;
+        grid-template-columns: 1fr;
+        height: 100vh;
+    }
+    .thirdcard img{
+        width: 90vw;
+        height: 50vh;
+        transform: translateX(-20px);
+        
+    }
+    .thirdcontent_card{
+        width: 90vw;
+         transform: translateX(-35vw) translateY(-50px);
+        font-size: 1rem;
+        padding: 10px;
+    }
+    .thirdcontent_card h5{
+        transform: translateY(-20px);
+         
+    }
+}
+/* subcontainer fourth styles */
+
+.sub2_imgcard{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    background-color: black;
+    animation-name: sub_card;
+    animation-timeline: view();
+    animation-range: entry 20px; 
+}
+.sub2_imgcard img{
+    height: 100%;
+    width: 100%;
+}
+/* .sub4_card{
+    height:100% ;
+    width: 100%;
+    
+} */
+@keyframes sub_card{
+    from{
+        opacity: 0;
+        transform: translateX(-10%);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.sub4_contentcard h3{
+    font-size: 2rem;
+}
+.sub4_contentcard{
+    position: absolute;
+    left: 40%;
+    top: 75%;
+    text-align: center;
+    font-size: large;
+    color: white;
+    animation-name: sub_content;
+    animation-timeline: view();
+    animation-range: entry 0px; 
+}
+@keyframes sub_content{
+    from{
+        opacity: 0;
+        transform: translatex(30%);
+    }
+    to{
+        opacity: 1;
+        transform: translatex(0);
+    }
+}
+.four{
+    width: 100vw;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+@media (max-width:575.98px){
+    .four{
+    width: 100vw;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+}
+
+ /* subcontainer fifth card styles */
+ .newsletter{
+    background-color: rgb(57, 57, 57);
+    color: white;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+ }
+ 
+ .five{
+    width: 100%;
+    height: 200vh;
+    display: flex;
+    flex-direction: column;
+    /* background-color: aqua; */
+    background-color: black;
+ }
+ .five h6{
+    font-size: large;
+    padding: 30px;
+ }
+ .newsletter button{
+    padding: 20px 50px;
+    background:linear-gradient(rgb(107, 1, 1), rgb(241, 2, 2));
+    color: white;
+    
+ }
+ .plusline{
+    height: 33%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: x-small;
+
+ }
+ .plusline i{
+    margin:0 5px;
+ }
+  .plusline span{
+ font-size: x-large;
+ }
+ 
+ .plusline_card1{
+    width: 20vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+ }
+ .plusline_card1 p{
+    text-align: center;
+    font-size: xx-small;
+ }
+.flex_plusline{
+    opacity: 0;
+    text-align: center;
+}
+.cardline{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ .button_card2{
+    color: white;
+    width: 90%;
+    height: 20vh;
+    padding: 30px;
+    margin: 0 auto;
+    border-bottom: 1px solid gray;
+    /* display: flex; */
+    /* flex-direction: column; */
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    justify-content: space-evenly;
+    gap: 10px;
+    text-align: center;
+ }
+ .button_card1{
+    color: white;
+    width: 90%;
+    height: 60vh;
+     margin: 0 auto;
+    border-bottom: 1px solid gray;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    
+ }
+
+ .copywrite_content{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: xx-small;
+    padding: 50px;
+ }
+ .copywrite_content p{
+    width: 50%;
+    text-align: center;
+ }
+  .footer_card{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(42, 41, 41);
+    color: white;
+  }
+  footer{
+    height: 20vh;
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    font-size: small;
+    padding: 30px;
+    gap: 10px;
+  }
+  .last_img{
+    height: 50px;
+    background-color: black;
+  }
+  @media (max-width:575.98px){
+    footer{
+    height: 20vh;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    font-size: small;
+    padding: 30px;
+    gap: 10px;
+  }
+  .flex_plusline{
+    opacity: 1;
+    text-align: center;
+    color: rgb(248, 246, 246);
+    transform: translateX(-100vw);
+}
+.flex_plusline p{
+    margin: 20px 220px 20px 20px;
+}
+.cardline{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.plusline_card1{
+    opacity: 0;
+}
+  }
